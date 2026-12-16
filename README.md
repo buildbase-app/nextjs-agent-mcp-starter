@@ -1,6 +1,6 @@
 # BuildBase Agent MCP Starter (`nextjs-agent-mcp-starter`)
 
-![Node.js](https://img.shields.io/badge/node-22+-brightgreen) ![Next.js](https://img.shields.io/badge/Next.js-16-black) ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue) ![MCP](https://img.shields.io/badge/MCP-2026--07--28-purple) ![License](https://img.shields.io/badge/license-MIT-green)
+![Node.js](https://img.shields.io/badge/node-22+-brightgreen) ![Next.js](https://img.shields.io/badge/Next.js-16-black) ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue) ![MCP](https://img.shields.io/badge/MCP-2026--07--28-purple) ![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-orange)
 
 Next.js 16 (App Router) + [`@buildbase/sdk`](https://www.npmjs.com/package/@buildbase/sdk) 1.9.0 (`^1.9.0`) starter for an **agent-first app**: a live MCP server with BuildBase-powered agent OAuth and the full agent-discovery surface, all from one `createAgentStack()` config.
 
@@ -83,3 +83,13 @@ Every tool runs under the granting user's BuildBase session — an agent can nev
 - Prune the `BUILTIN_TOOLS` list in `src/lib/agent.ts`: start by removing the "Destructive" group.
 - If browser-based MCP clients must be restricted, set `allowedOrigins` in `mcp.handler`.
 - Point `onError` at your real telemetry instead of `console.error`.
+
+## License
+
+Source-available, not open source. Copyright (c) 2026 Jagodana LLC. This repository is under the [PolyForm Noncommercial License 1.0.0](LICENSE.md).
+
+- **Free:** reading and learning from the code, and running or changing it for personal use, hobby projects, study, research or testing. Charities, schools, public research bodies and government institutions can use it free too.
+- **Needs a commercial license:** any use by or for a business, including use inside a company, client work, and anything that earns money, such as selling it or running it as a paid service.
+- **Not licensed:** the BuildBase name and logo, which are trademarks of Jagodana LLC. The BuildBase service itself is governed by its own terms.
+
+Copies and forks must keep [LICENSE.md](LICENSE.md) and the `Required Notice:` lines in [NOTICE](NOTICE). For a commercial license, contact Jagodana LLC through [jagodana.com](https://jagodana.com).
